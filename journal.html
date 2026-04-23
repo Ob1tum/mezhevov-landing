@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Журнал — Александр Межевов</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-slate-900 antialiased">
+
+    <!-- Навигация -->
+    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-xl font-bold tracking-tighter uppercase">
+                <a href="index.html">Александр Межевов</a>
+            </div>
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-500 uppercase tracking-widest">
+                <a href="index.html#about" class="hover:text-slate-900 transition">Обо мне</a>
+                <a href="index.html#products" class="hover:text-slate-900 transition">Услуги</a>
+                <a href="index.html#segments" class="hover:text-slate-900 transition">Направления</a>
+                <a href="index.html#method" class="hover:text-slate-900 transition">Метод</a>
+                <a href="journal.html" class="text-slate-900 transition">Журнал</a>
+                <a href="index.html#contact" class="px-5 py-2 bg-slate-900 text-white rounded-full hover:bg-slate-800 transition">Связаться</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-slate-900 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100">
+            <nav class="flex flex-col items-center space-y-6 py-8 text-lg uppercase tracking-widest">
+                <a href="index.html#about" class="mobile-menu-link text-slate-600 hover:text-slate-900 transition">Обо мне</a>
+                <a href="index.html#products" class="mobile-menu-link text-slate-600 hover:text-slate-900 transition">Услуги</a>
+                <a href="index.html#segments" class="mobile-menu-link text-slate-600 hover:text-slate-900 transition">Направления</a>
+                <a href="index.html#method" class="mobile-menu-link text-slate-600 hover:text-slate-900 transition">Метод</a>
+                <a href="journal.html" class="text-slate-600 hover:text-slate-900 transition">Журнал</a>
+                <a href="index.html#contact" class="mobile-menu-link px-8 py-3 mt-4 bg-slate-900 text-white rounded-full hover:bg-slate-800 transition">Связаться</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24 px-6 max-w-7xl mx-auto">
+        
+        <!-- Заголовок блога -->
+        <div class="mb-16">
+            <h1 class="text-5xl md:text-6xl font-bold tracking-tighter mb-4">Контекст</h1>
+            <p class="mt-8 text-xl text-slate-500 leading-relaxed max-w-lg italic border-l-4 border-slate-200 pl-6">Заметки сборщика реальности. О лидерстве, стратегиях и внутренних опорах.</p>
+        </div>
+
+        <!-- Рубрикатор (Теги) -->
+        <div class="flex flex-wrap gap-4 mb-16">
+            <button data-filter="all" class="filter-btn px-4 py-2 bg-slate-900 text-white border border-transparent rounded-full text-sm hover:shadow-lg transition">Все статьи</button>
+            <button data-filter="strategy" class="filter-btn px-4 py-2 bg-white border border-slate-200 rounded-full text-sm text-slate-600 hover:border-slate-400 transition">#Стратегия</button>
+            <button data-filter="leadership" class="filter-btn px-4 py-2 bg-white border border-slate-200 rounded-full text-sm text-slate-600 hover:border-slate-400 transition">#Лидерство</button>
+            <button data-filter="team" class="filter-btn px-4 py-2 bg-white border border-slate-200 rounded-full text-sm text-slate-600 hover:border-slate-400 transition">#Команда</button>
+            <button data-filter="cases" class="filter-btn px-4 py-2 bg-white border border-slate-200 rounded-full text-sm text-slate-600 hover:border-slate-400 transition">#Кейсы</button>
+        </div>
+
+        <!-- Сетка статей с микроразметкой Schema.org -->
+        <div class="grid md:grid-cols-2 gap-12">
+            
+            <!-- Карточка статьи 1 -->
+            <article class="article-card group cursor-pointer" data-category="strategy" itemscope itemtype="http://schema.org/BlogPosting">
+                <a href="articles/strategy-transition.html" class="block" tabindex="-1">
+                    <div class="aspect-[16/9] bg-slate-100 mb-6 overflow-hidden rounded-2xl border border-slate-100 transition duration-700 group-hover:shadow-lg">
+                        <img src="assets/strategy.jpg" alt="Стратегия" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                    </div>
+                </a>
+                <div class="flex items-center text-sm text-slate-400 mb-3 space-x-4 uppercase tracking-widest font-semibold text-xs">
+                    <span class="text-slate-900">#Стратегия</span>
+                    <span>•</span>
+                    <time itemprop="datePublished" datetime="2023-10-15">15 Октября 2023</time>
+                    <span>•</span>
+                    <span>7 мин чтения</span>
+                </div>
+                <h2 class="text-2xl font-bold tracking-tight mb-3 group-hover:text-slate-500 transition" itemprop="headline">
+                    <a href="articles/strategy-transition.html" itemprop="url">Почему ваша стратегия на 5 лет больше не работает: переход к стратегированию</a>
+                </h2>
+                <p class="text-slate-500 leading-relaxed" itemprop="description">
+                    Как жесткое бизнес-планирование убивает адаптивность компании и почему гибкий процесс побеждает в эпоху неопределенности.
+                </p>
+            </article>
+
+            <!-- Карточка статьи 2 -->
+            <article class="article-card group cursor-pointer" data-category="leadership" itemscope itemtype="http://schema.org/BlogPosting">
+                <a href="articles/vertical-development.html" class="block" tabindex="-1">
+                    <div class="aspect-[16/9] bg-slate-100 mb-6 overflow-hidden rounded-2xl border border-slate-100 transition duration-700 group-hover:shadow-lg">
+                        <img src="assets/leadership.jpg" alt="Лидерство" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                    </div>
+                </a>
+                <div class="flex items-center text-sm text-slate-400 mb-3 space-x-4 uppercase tracking-widest font-semibold text-xs">
+                    <span class="text-slate-900">#Лидерство</span>
+                    <span>•</span>
+                    <time itemprop="datePublished" datetime="2023-10-10">10 Октября 2023</time>
+                    <span>•</span>
+                    <span>5 мин чтения</span>
+                </div>
+                <h2 class="text-2xl font-bold tracking-tight mb-3 group-hover:text-slate-500 transition" itemprop="headline">
+                    <a href="articles/vertical-development.html" itemprop="url">Вертикальное развитие лидеров: как масштаб мышления СЕО ограничивает рост компании</a>
+                </h2>
+                <p class="text-slate-500 leading-relaxed" itemprop="description">
+                    Разбираем логики действия и как внутренние ограничения руководителя становятся потолком для всего бизнеса.
+                </p>
+            </article>
+
+            <!-- Карточка статьи 3 -->
+            <article class="article-card group cursor-pointer" data-category="team" itemscope itemtype="http://schema.org/BlogPosting">
+                <a href="articles/adult-team-system.html" class="block" tabindex="-1">
+                    <div class="aspect-[16/9] bg-slate-100 mb-6 overflow-hidden rounded-2xl border border-slate-100 transition duration-700 group-hover:shadow-lg">
+                        <img src="assets/team.jpg" alt="Команда" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                    </div>
+                </a>
+                <div class="flex items-center text-sm text-slate-400 mb-3 space-x-4 uppercase tracking-widest font-semibold text-xs">
+                    <span class="text-slate-900">#Команда</span>
+                    <span>•</span>
+                    <time itemprop="datePublished" datetime="2023-09-20">20 Сентября 2023</time>
+                    <span>•</span>
+                    <span>6 мин чтения</span>
+                </div>
+                <h2 class="text-2xl font-bold tracking-tight mb-3 group-hover:text-slate-500 transition" itemprop="headline">
+                    <a href="articles/adult-team-system.html" itemprop="url">Как перестать быть «нянькой» для своей команды: строим взрослую систему</a>
+                </h2>
+                <p class="text-slate-500 leading-relaxed" itemprop="description">
+                    Разбираем причины инфантилизма сотрудников и шаги к созданию самоуправляемой структуры, где каждый несет ответственность за свой участок.
+                </p>
+            </article>
+
+            <!-- Карточка статьи 4 -->
+            <article class="article-card group cursor-pointer" data-category="cases" itemscope itemtype="http://schema.org/BlogPosting">
+                <a href="articles/case-operational-chaos.html" class="block" tabindex="-1">
+                    <div class="aspect-[16/9] bg-slate-100 mb-6 overflow-hidden rounded-2xl border border-slate-100 transition duration-700 group-hover:shadow-lg">
+                        <img src="assets/case.jpg" alt="Кейс" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                    </div>
+                </a>
+                <div class="flex items-center text-sm text-slate-400 mb-3 space-x-4 uppercase tracking-widest font-semibold text-xs">
+                    <span class="text-slate-900">#Кейсы</span>
+                    <span>•</span>
+                    <time itemprop="datePublished" datetime="2023-09-05">5 Сентября 2023</time>
+                    <span>•</span>
+                    <span>8 мин чтения</span>
+                </div>
+                <h2 class="text-2xl font-bold tracking-tight mb-3 group-hover:text-slate-500 transition" itemprop="headline">
+                    <a href="articles/case-operational-chaos.html" itemprop="url">Кейс: Вывод производственной компании из операционного хаоса за 3 месяца</a>
+                </h2>
+                <p class="text-slate-500 leading-relaxed" itemprop="description">
+                    Практический пример того, как смена парадигмы мышления собственника позволила увеличить выручку на 40% без расширения штата.
+                </p>
+            </article>
+
+            <!-- Карточка статьи 5 -->
+            <article class="article-card group cursor-pointer" data-category="leadership" itemscope itemtype="http://schema.org/BlogPosting">
+                <a href="articles/founder-energy.html" class="block" tabindex="-1">
+                    <div class="aspect-[16/9] bg-slate-100 mb-6 overflow-hidden rounded-2xl border border-slate-100 transition duration-700 group-hover:shadow-lg">
+                        <img src="assets/energy.jpg" alt="Энергия основателя" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                    </div>
+                </a>
+                <div class="flex items-center text-sm text-slate-400 mb-3 space-x-4 uppercase tracking-widest font-semibold text-xs">
+                    <span class="text-slate-900">#Лидерство</span>
+                    <span>•</span>
+                    <time itemprop="datePublished" datetime="2023-08-28">28 Августа 2023</time>
+                    <span>•</span>
+                    <span>5 мин чтения</span>
+                </div>
+                <h2 class="text-2xl font-bold tracking-tight mb-3 group-hover:text-slate-500 transition" itemprop="headline">
+                    <a href="articles/founder-energy.html" itemprop="url">Энергия основателя: куда утекают силы и как их вернуть</a>
+                </h2>
+                <p class="text-slate-500 leading-relaxed" itemprop="description">
+                    Почему выгорание — это не усталость от работы, а потеря смыслов. Технологии возвращения внутренней опоры и мотивации.
+                </p>
+            </article>
+
+        </div>
+    </main>
+
+    <footer class="py-12 border-t border-slate-100 text-center text-slate-400 text-sm">
+        <div class="flex justify-center space-x-6 mb-6">
+            <a href="https://t.me/amezhevov" target="_blank" rel="noopener noreferrer" class="hover:text-slate-900 transition uppercase tracking-widest font-semibold">Telegram</a>
+            <a href="https://www.youtube.com/@aleksandrmezhevov" target="_blank" rel="noopener noreferrer" class="hover:text-slate-900 transition uppercase tracking-widest font-semibold">YouTube</a>
+            <a href="https://tenchat.ru/amezhevov" target="_blank" rel="noopener noreferrer" class="hover:text-slate-900 transition uppercase tracking-widest font-semibold">TenChat</a>
+        </div>
+        <p>© 2026 Александр Межевов. Все права защищены.</p>
+        <p class="mt-2"><a href="#" class="hover:text-slate-600 transition">Политика конфиденциальности</a></p>
+    </footer>
+
+    <!-- Скрипт для фильтрации статей по тегам -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const articles = document.querySelectorAll('.article-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-filter');
+
+                    // Обновляем визуальное состояние кнопок (активная/неактивная)
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-slate-900', 'text-white', 'border-transparent', 'hover:shadow-lg');
+                        b.classList.add('bg-white', 'text-slate-600', 'border-slate-200');
+                    });
+                    btn.classList.remove('bg-white', 'text-slate-600', 'border-slate-200');
+                    btn.classList.add('bg-slate-900', 'text-white', 'border-transparent', 'hover:shadow-lg');
+
+                    // Показываем нужные статьи и скрываем остальные
+                    articles.forEach(article => {
+                        if (filter === 'all' || article.getAttribute('data-category') === filter) {
+                            article.style.display = 'block';
+                        } else {
+                            article.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+    <script src="main.js"></script>
+</body>
+
+</html>

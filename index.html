@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Александр Межевов — Сборщик Реальности</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,700;1,300&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-slate-900 antialiased">
+
+    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-xl font-bold tracking-tighter uppercase">
+                <a href="index.html">Александр Межевов</a>
+            </div>
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-500 uppercase tracking-widest">
+                <a href="#about" class="hover:text-slate-900 transition">Обо мне</a>
+                <a href="#products" class="hover:text-slate-900 transition">Услуги</a>
+                <a href="#segments" class="hover:text-slate-900 transition">Направления</a>
+                <a href="#method" class="hover:text-slate-900 transition">Метод</a>
+                <a href="journal.html" class="hover:text-slate-900 transition">Журнал</a>
+                <a href="#contact"
+                    class="px-5 py-2 bg-slate-900 text-white rounded-full hover:bg-slate-800 transition">Связаться</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-slate-900 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100">
+            <nav class="flex flex-col items-center space-y-6 py-8 text-lg uppercase tracking-widest">
+                <a href="#about" class="mobile-menu-link text-slate-600 hover:text-slate-900 transition">Обо мне</a>
+                <a href="#products" class="mobile-menu-link text-slate-600 hover:text-slate-900 transition">Услуги</a>
+                <a href="#segments" class="mobile-menu-link text-slate-600 hover:text-slate-900 transition">Направления</a>
+                <a href="#method" class="mobile-menu-link text-slate-600 hover:text-slate-900 transition">Метод</a>
+                <a href="journal.html" class="text-slate-600 hover:text-slate-900 transition">Журнал</a>
+                <a href="#contact" class="mobile-menu-link px-8 py-3 mt-4 bg-slate-900 text-white rounded-full hover:bg-slate-800 transition">Связаться</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-gradient pt-40 pb-24 px-6 first-screen">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center cursor-default">
+            <div>
+                <span class="text-slate-400 font-medium tracking-widest uppercase text-xs">Коуч. Стратег.
+                    Предприниматель.</span>
+                <h1 class="text-5xl md:text-7xl font-bold mt-4 leading-tight tracking-tighter">
+                    Помогаю лидерам <br>вернуть <span class="text-slate-400 italic font-light">живость.</span>
+                </h1>
+                <p class="mt-8 text-xl text-slate-500 leading-relaxed max-w-lg italic border-l-4 border-slate-200 pl-6">
+                    «Когда ты достиг всего, что должен был, но внутри — пустота. Это не сбой. Это знак, что пора
+                    перестраивать путь под себя».
+                </p>
+                <div class="mt-10">
+                    <a href="https://t.me/amezhevov" target="_blank" rel="noopener noreferrer"
+                        class="inline-block px-8 py-4 bg-slate-900 text-white font-semibold rounded-lg hover:shadow-2xl transition-all transform hover:-translate-y-1">
+                        Записаться на диагностику
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="aspect-[4/5] bg-slate-200 rounded-2xl overflow-hidden transition duration-700">
+                    <img src="./assets/hero.jpg" alt="Александр Межевов">
+                    <!--- div class="flex items-center justify-center h-full text-slate-400">Фото Александра Межевова</div --->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок социального доказательства (Компании/Клиенты) -->
+    <section class="py-10 border-b border-slate-100 bg-white hidden md:block">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-xs font-semibold text-slate-400 uppercase tracking-widest mb-8">Опыт работы с лидерами из компаний:</p>
+            <div class="flex flex-wrap justify-center items-center gap-12 opacity-40 grayscale hover:grayscale-0 transition duration-500">
+                <span class="text-2xl font-bold tracking-tighter text-slate-800 font-serif">СБЕР</span>
+                <span class="text-2xl font-bold tracking-tighter text-slate-800 font-serif">РОСАТОМ</span>
+                <span class="text-2xl font-bold tracking-tighter text-slate-800 font-serif">X5 GROUP</span>
+                <span class="text-2xl font-bold tracking-tighter text-slate-800 font-serif">ГАЗПРОМ</span>
+                <span class="text-2xl font-bold tracking-tighter text-slate-800 font-serif">ЕВРАЗ</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="segments" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold tracking-tight mb-16">С чем мы будем работать:</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div
+                    class="bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-slate-300 transition">
+                    <div class="w-12 h-12 bg-slate-900 text-white rounded-lg flex items-center justify-center mb-6">01
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Выгоревший достигатель</h3>
+                    <p class="text-slate-500 leading-relaxed">Всё вроде есть, а внутри — пусто. Помогаю вернуть чувство
+                        «я живу», а не просто «функционирую».</p>
+                </div>
+                <div
+                    class="bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-slate-300 transition">
+                    <div class="w-12 h-12 bg-slate-900 text-white rounded-lg flex items-center justify-center mb-6">02
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Операционный заложник</h3>
+                    <p class="text-slate-500 leading-relaxed">Боитесь делегировать — всё рухнет? Выстроим систему, где
+                        бизнес не обваливается без ваших рук.</p>
+                </div>
+                <div
+                    class="bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-slate-300 transition">
+                    <div class="w-12 h-12 bg-slate-900 text-white rounded-lg flex items-center justify-center mb-6">03
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Масштабный переход</h3>
+                    <p class="text-slate-500 leading-relaxed">Выросли из старой роли? Помогу выйти за её пределы,
+                        создавая новое, не разрушая старое.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-20 items-start">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-slate-900 p-8 rounded-xl text-white">
+                        <div class="text-4xl font-bold mb-2">20+</div>
+                        <div class="text-sm text-slate-400 uppercase tracking-widest">Лет в бизнесе</div>
+                    </div>
+                    <div class="bg-slate-100 p-8 rounded-xl">
+                        <div class="text-4xl font-bold mb-2">Executive</div>
+                        <div class="text-sm text-slate-500 uppercase tracking-widest font-semibold italic">MBA РАНХиГС
+                        </div>
+                    </div>
+                    <div class="col-span-2 bg-slate-50 p-8 rounded-xl border border-slate-200">
+                        <p class="text-slate-600 leading-relaxed">
+                            Я — действующий предприниматель. От подвала до лидера рынка искусственных елей. Прошел
+                            рейдерские захваты, суды и кризисы. Я говорю с вами на одном языке.
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-4xl font-bold leading-tight mb-8">Почему мне доверяют суровые производственники и
+                        топ-менеджеры?</h2>
+                    <p class="text-lg text-slate-600 mb-6">
+                        Я не мотивационный спикер. Я — честный, опытный собеседник. Мой голос — это голос взрослого,
+                        который умеет держать сложное и раскладывать его на шаги.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center space-x-3">
+                            <span class="text-green-500">✔</span>
+                            <span class="font-medium">Опыт работы с крупными заводами и банками (Сбер)</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="text-green-500">✔</span>
+                            <span class="font-medium">Симбиоз бизнеса, психологии и наставничества</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="text-green-500">✔</span>
+                            <span class="font-medium">Работа с глубинными причинами, а не симптомами</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-20 pt-16 border-t border-slate-100 max-w-4xl mx-auto">
+                <h3 class="text-sm uppercase tracking-widest text-slate-400 mb-8 text-center">Почему я здесь</h3>
+                <div class="accent-border pl-8 space-y-6">
+                    <p class="text-2xl text-slate-800 leading-relaxed font-light">
+                        Я занимаюсь коучингом и стратегированием, потому что прошел этот путь сам. Сначала были вопросы:
+                        <span class="font-semibold italic">«Как быть эффективнее?»</span>. Затем: <span
+                            class="font-semibold italic">«Как быть счастливее?»</span>.
+                    </p>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        Более 20 лет я был руководителем и собственником бизнеса. Я не просто брал теоретические знания — я
+                        проверял их на практике в цехах и на переговорах. Сегодня мой опыт — это сплав предпринимательства и
+                        глубокой исследовательской практики. Я помогаю клиентам осознать, как они устроены, чтобы достичь их
+                        истинных целей.
+                    </p>
+                    <div class="pt-4">
+                        <p class="text-slate-900 font-bold uppercase tracking-widest text-xs">Миссия:</p>
+                        <p class="text-slate-500 italic">Меняться самому через помощь людям и производить больше счастья.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold mb-16 tracking-tighter">Форматы работы</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="border-b border-slate-200 pb-12">
+                    <h4 class="text-2xl font-bold mb-4">Личный коучинг</h4>
+                    <p class="text-slate-600 mb-6">Безопасное пространство и работа «чистым зеркалом». Самореализация и преодоление кризиса через инсайты и эксперименты.</p>
+                    <div class="text-sm bg-white p-4 rounded-lg shadow-sm border border-slate-100">
+                        <span class="font-bold">Шаг 1:</span> Установочная встреча (30 мин). Поймем, есть ли «химия» и могу ли я быть полезен.
+                    </div>
+                </div>
+                <div class="border-b border-slate-200 pb-12">
+                    <h4 class="text-2xl font-bold mb-4">Командный коучинг</h4>
+                    <p class="text-slate-600 mb-6">Раскрытие потенциала команды. Преодоление сопротивления и повышение эффективности через доверие.</p>
+                    <div class="text-sm bg-white p-4 rounded-lg shadow-sm border border-slate-100">
+                        <span class="font-bold">Результат:</span> Вдохновленные сотрудники и ответственность за решения, которые они предложили сами.
+                    </div>
+                </div>
+                <div class="border-b border-slate-200 pb-12">
+                    <h4 class="text-2xl font-bold mb-4">Стратегирование</h4>
+                    <p class="text-slate-600 mb-6">Гибкость вместо планов на 5 лет. Быстрая реакция на возможности рынка и баланс краткосрочных результатов.</p>
+                    <div class="text-sm bg-white p-4 rounded-lg shadow-sm border border-slate-100">
+                        <span class="font-bold">Старт:</span> Установочная встреча с руководителем (без оплаты).
+                    </div>
+                </div>
+                <div class="border-b border-slate-200 pb-12">
+                    <h4 class="text-2xl font-bold mb-4">Вертикальное развитие (LDP)</h4>
+                    <p class="text-slate-600 mb-6">Научный подход к лидерству. Исследование профиля развития (Harthill LDP) и дебрифинг для роста эффективности на 30%.</p>
+                    <div class="text-sm bg-white p-4 rounded-lg shadow-sm border border-slate-100">
+                        <span class="font-bold">Суть:</span> Глубокая расшифровка результатов и формирование личного плана развития.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="method" class="py-24 px-6 bg-slate-900 text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6 italic font-light tracking-tighter">Метод пересборки</h2>
+            <h3 class="text-2xl font-light italic mb-8">«Коуч — это собиратель реальности»</h3>
+            <p class="max-w-2xl mx-auto text-slate-400 leading-relaxed mb-16">
+                Я помогаю составить из разрозненных частей вашей личности, идей и целей — одно целое. Опора для движения к
+                цели через работу с внутренними барьерами.
+            </p>
+            <div class="relative space-y-12">
+                <div class="flex flex-col md:flex-row items-center justify-between relative z-10">
+                    <div class="md:w-1/3 text-right pr-8 hidden md:block">
+                        <h4 class="text-xl font-bold">Осознание барьеров</h4>
+                    </div>
+                    <div
+                        class="w-12 h-12 bg-white text-slate-900 rounded-full flex items-center justify-center font-bold">
+                        1</div>
+                    <div class="md:w-1/3 text-left pl-8">
+                        <h4 class="text-xl font-bold md:hidden">Осознание барьеров</h4>
+                        <p class="text-slate-400">Находим ваш внутренний «каркас», который сковывает движение и мешает
+                            проявляться.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-center justify-between relative z-10">
+                    <div class="md:w-1/3 text-right pr-8 hidden md:block">
+                        <h4 class="text-xl font-bold">Смена стратегии</h4>
+                    </div>
+                    <div
+                        class="w-12 h-12 bg-white text-slate-900 rounded-full flex items-center justify-center font-bold">
+                        2</div>
+                    <div class="md:w-1/3 text-left pl-8">
+                        <h4 class="text-xl font-bold md:hidden">Смена стратегии</h4>
+                        <p class="text-slate-400">Перестаем «тушить пожары» телом. Переходим из режима машины в режим
+                            стратега.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-center justify-between relative z-10">
+                    <div class="md:w-1/3 text-right pr-8 hidden md:block">
+                        <h4 class="text-xl font-bold">Устойчивый результат</h4>
+                    </div>
+                    <div
+                        class="w-12 h-12 bg-white text-slate-900 rounded-full flex items-center justify-center font-bold">
+                        3</div>
+                    <div class="md:w-1/3 text-left pl-8">
+                        <h4 class="text-xl font-bold md:hidden">Устойчивый результат</h4>
+                        <p class="text-slate-400">Внедряем изменения в бизнес и жизнь так, чтобы они не зависели от
+                            вашего настроения.</p>
+                    </div>
+                </div>
+                <div class="absolute top-0 bottom-0 left-1/2 w-px bg-slate-700 -z-0 hidden md:block"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок с отзывами -->
+    <section id="testimonials" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold tracking-tighter mb-4">Слова клиентов</h2>
+                <p class="text-lg text-slate-500 max-w-2xl mx-auto">Я работаю с конфиденциальными запросами собственников и топ-менеджеров, поэтому публикую истории без фамилий, но с реальными результатами.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Отзыв 1 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 relative group hover:border-slate-300 transition duration-300">
+                    <div class="text-6xl text-slate-200 absolute top-4 right-6 font-serif leading-none group-hover:text-slate-300 transition">"</div>
+                    <p class="text-slate-600 mb-8 italic relative z-10 text-sm leading-relaxed">
+                        «Я пришел с запросом на масштабирование, а выяснилось, что я сам был главным "узким горлышком" своей компании. Александр помог выйти из операционки, делегировать то, за что я держался годами, и наконец-то посмотреть на бизнес сверху.»
+                    </p>
+                    <div class="mt-auto border-t border-slate-200 pt-4">
+                        <p class="font-bold text-slate-900 text-sm">СЕО производственного холдинга</p>
+                        <p class="text-xs text-slate-500 uppercase tracking-widest mt-1">Рост выручки на 40%</p>
+                    </div>
+                </div>
+                <!-- Отзыв 2 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 relative group hover:border-slate-300 transition duration-300">
+                    <div class="text-6xl text-slate-200 absolute top-4 right-6 font-serif leading-none group-hover:text-slate-300 transition">"</div>
+                    <p class="text-slate-600 mb-8 italic relative z-10 text-sm leading-relaxed">
+                        «До работы с Александром я чувствовал полное выгорание. Вроде все есть, бизнес работает, а энергии ноль. Мы разобрали мои внутренние барьеры и перестроили роль в компании. Я снова почувствовал вкус к делу и жизни.»
+                    </p>
+                    <div class="mt-auto border-t border-slate-200 pt-4">
+                        <p class="font-bold text-slate-900 text-sm">Владелец IT-компании</p>
+                        <p class="text-xs text-slate-500 uppercase tracking-widest mt-1">Возврат личной энергии</p>
+                    </div>
+                </div>
+                <!-- Отзыв 3 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 relative group hover:border-slate-300 transition duration-300">
+                    <div class="text-6xl text-slate-200 absolute top-4 right-6 font-serif leading-none group-hover:text-slate-300 transition">"</div>
+                    <p class="text-slate-600 mb-8 italic relative z-10 text-sm leading-relaxed">
+                        «Командный коучинг с Александром — это прорыв. Мои топы перестали быть "детьми", ждущими указаний, и начали брать ответственность на себя. Мы внедрили систему, где каждый отвечает за свой участок как взрослый.»
+                    </p>
+                    <div class="mt-auto border-t border-slate-200 pt-4">
+                        <p class="font-bold text-slate-900 text-sm">Топ-менеджер федеральной сети</p>
+                        <p class="text-xs text-slate-500 uppercase tracking-widest mt-1">Пересборка команды</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="journal-preview" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+                <h2 class="text-4xl font-bold tracking-tighter mb-4 md:mb-0">Заметки сборщика</h2>
+                <a href="journal.html" class="hidden md:inline-block text-slate-500 hover:text-slate-900 font-medium uppercase tracking-widest text-sm transition">Читать весь журнал →</a>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Карточка 1 -->
+                <article class="group cursor-pointer">
+                    <a href="articles/strategy-transition.html" class="block" tabindex="-1">
+                        <div class="aspect-[16/9] bg-slate-100 mb-6 overflow-hidden rounded-2xl border border-slate-100 transition duration-700 group-hover:shadow-lg">
+                            <img src="assets/strategy.jpg" alt="Стратегия" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                        </div>
+                    </a>
+                    <div class="flex items-center text-sm text-slate-400 mb-3 space-x-4 uppercase tracking-widest font-semibold text-xs">
+                        <span class="text-slate-900">#Стратегия</span>
+                        <span>•</span>
+                        <time datetime="2023-10-15">15 Октября 2023</time>
+                    </div>
+                    <h3 class="text-2xl font-bold tracking-tight mb-3 group-hover:text-slate-500 transition">
+                        <a href="articles/strategy-transition.html">Почему ваша стратегия на 5 лет больше не работает: переход к стратегированию</a>
+                    </h3>
+                    <p class="text-slate-500 leading-relaxed">
+                        Как жесткое бизнес-планирование убивает адаптивность компании и почему гибкий процесс побеждает в эпоху неопределенности.
+                    </p>
+                </article>
+
+                <!-- Карточка 2 -->
+                <article class="group cursor-pointer">
+                    <a href="articles/vertical-development.html" class="block" tabindex="-1">
+                        <div class="aspect-[16/9] bg-slate-100 mb-6 overflow-hidden rounded-2xl border border-slate-100 transition duration-700 group-hover:shadow-lg">
+                            <img src="assets/leadership.jpg" alt="Лидерство" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                        </div>
+                    </a>
+                    <div class="flex items-center text-sm text-slate-400 mb-3 space-x-4 uppercase tracking-widest font-semibold text-xs">
+                        <span class="text-slate-900">#Лидерство</span>
+                        <span>•</span>
+                        <time datetime="2023-10-10">10 Октября 2023</time>
+                    </div>
+                    <h3 class="text-2xl font-bold tracking-tight mb-3 group-hover:text-slate-500 transition">
+                        <a href="articles/vertical-development.html">Вертикальное развитие лидеров: как масштаб мышления СЕО ограничивает рост компании</a>
+                    </h3>
+                    <p class="text-slate-500 leading-relaxed">
+                        Разбираем логики действия и как внутренние ограничения руководителя становятся потолком для всего бизнеса.
+                    </p>
+                </article>
+            </div>
+            
+            <!-- Кнопка для мобилок -->
+            <div class="mt-12 text-center md:hidden">
+                <a href="journal.html" class="inline-block w-full py-4 border-2 border-slate-200 text-slate-900 font-bold rounded-xl hover:bg-slate-100 transition">Все статьи</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок FAQ -->
+    <section id="faq" class="py-24 px-6 bg-white border-t border-slate-100">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold tracking-tighter mb-12 text-center">Частые вопросы</h2>
+            <div class="space-y-4">
+                <details class="group bg-slate-50 rounded-xl border border-slate-100 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex cursor-pointer items-center justify-between gap-1.5 p-6 text-slate-900 font-medium">
+                        <h3 class="text-lg font-bold">Это психотерапия или бизнес-консалтинг?</h3>
+                        <span class="shrink-0 transition duration-300 group-open:-rotate-180">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 leading-relaxed border-t border-slate-100 pt-4 mt-2">
+                        <p>Ни то, ни другое. Я не лечу детские травмы и не пишу за вас финансовые планы. Коучинг руководителей — это работа с вашим мышлением, барьерами и стратегиями принятия решений. Я помогаю вам найти ответы, которые уже есть внутри вас, и перевести их в системные бизнес-действия.</p>
+                    </div>
+                </details>
+                <details class="group bg-slate-50 rounded-xl border border-slate-100 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex cursor-pointer items-center justify-between gap-1.5 p-6 text-slate-900 font-medium">
+                        <h3 class="text-lg font-bold">Сколько времени нужно для результата?</h3>
+                        <span class="shrink-0 transition duration-300 group-open:-rotate-180">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 leading-relaxed border-t border-slate-100 pt-4 mt-2">
+                        <p>Первые инсайты и сдвиги происходят уже на установочной встрече. Для глубокой трансформации и закрепления новых паттернов поведения обычно требуется от 5 до 10 сессий (2-3 месяца работы).</p>
+                    </div>
+                </details>
+                <details class="group bg-slate-50 rounded-xl border border-slate-100 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex cursor-pointer items-center justify-between gap-1.5 p-6 text-slate-900 font-medium">
+                        <h3 class="text-lg font-bold">Как проходит первая встреча?</h3>
+                        <span class="shrink-0 transition duration-300 group-open:-rotate-180">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-slate-600 leading-relaxed border-t border-slate-100 pt-4 mt-2">
+                        <p>Это 30-минутный бесплатный созвон (диагностика). Мы знакомимся, вы озвучиваете свой запрос. Я честно говорю, могу ли я помочь в вашей ситуации. Если у нас возникает "химия" и совпадение по ценностям — мы договариваемся о формате работы.</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 text-center">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-4xl font-bold mb-8 italic font-light tracking-tighter">Если ты сейчас в такой точке — приходи. Мы можем подумать вместе.</h2>
+            <p class="text-slate-500 mb-12 text-lg leading-relaxed">
+                Я не забираю боль — я помогаю выдержать её и пройти. Без Бали, дауншифтинга и побега от реальности.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="https://t.me/amezhevov" target="_blank" rel="noopener noreferrer"
+                    class="bg-[#24A1DE] text-white px-8 py-4 rounded-xl font-bold hover:shadow-xl transition">Написать в
+                    Telegram</a>
+                <a href="mailto:contact@mezhevov.com" target="_blank" rel="noopener noreferrer"
+                    class="border-2 border-slate-200 px-8 py-4 rounded-xl font-bold hover:bg-slate-50 transition">Написать
+                    на почту</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-slate-100 text-center text-slate-400 text-sm">
+        <div class="flex justify-center space-x-6 mb-6">
+            <a href="https://t.me/amezhevov" target="_blank" rel="noopener noreferrer" class="hover:text-slate-900 transition uppercase tracking-widest font-semibold">Telegram</a>
+            <a href="https://www.youtube.com/@aleksandrmezhevov" target="_blank" rel="noopener noreferrer" class="hover:text-slate-900 transition uppercase tracking-widest font-semibold">YouTube</a>
+            <a href="https://tenchat.ru/amezhevov" target="_blank" rel="noopener noreferrer" class="hover:text-slate-900 transition uppercase tracking-widest font-semibold">TenChat</a>
+        </div>
+        <p>© 2026 Александр Межевов. Сборщик реальности.</p>
+        <p class="mt-2"><a href="#" class="hover:text-slate-600 transition">Политика конфиденциальности</a></p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

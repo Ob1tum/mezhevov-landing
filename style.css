@@ -1,0 +1,90 @@
+:root {
+    --color-linen: #f9f8f6;
+    --color-asphalt: #2d3436;
+    --color-grey-blue: #788b9c;
+    --color-gold: #d4af37;
+    --color-terracotta: #c86b5e;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+    background-color: var(--color-linen);
+    color: var(--color-asphalt);
+}
+
+h1, h2, h3, h4, h5, h6, .font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+.hero-gradient {
+    background: linear-gradient(180deg, rgba(249,248,246,1) 0%, rgba(226,232,240,0.5) 100%);
+}
+
+.accent-border {
+    border-left: 4px solid var(--color-terracotta);
+}
+
+/* === КОМПОНЕНТЫ === */
+
+.btn-primary {
+    display: inline-block;
+    padding: 0.5rem 1.25rem;
+    background-color: var(--color-asphalt);
+    color: var(--color-linen);
+    border-radius: 9999px;
+    transition: background-color 0.15s ease-in-out;
+}
+.btn-primary:hover {
+    background-color: var(--color-grey-blue);
+}
+
+.btn-hero {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: var(--color-terracotta);
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    transition: all 0.2s ease-in-out;
+}
+.btn-hero:hover {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    transform: translateY(-0.25rem);
+}
+
+.service-card {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    border-top: 4px solid transparent;
+    transition: all 0.3s ease-in-out;
+}
+.service-card:hover {
+    border-top-color: var(--color-gold);
+    transform: translateY(-4px);
+}
+
+.icon-box {
+    width: 3rem;
+    height: 3rem;
+    color: var(--color-terracotta);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.method-step {
+    width: 3rem;
+    height: 3rem;
+    background-color: #ffffff;
+    color: #0f172a;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
